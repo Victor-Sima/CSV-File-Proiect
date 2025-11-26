@@ -1,0 +1,6 @@
+brand,model,price,processor,ram,storage,screenSize,weight,releaseDate
+Dell,XPS 13,1200,i7,16,512,13.3,1.2,2023-01-15
+Apple,MacBook Pro,-500,M1,16,1024,16,1.4,2023-02-20
+HP,Spectre x360,1500,i7,0,1024,15.6,1.3,2023-03-10
+Lenovo,ThinkPad X1,1800,i7,16,512,14,1.1,invalid-date
+ASUS,ZenBook,1000,i5,8,512,5,1.0,2023-05-12

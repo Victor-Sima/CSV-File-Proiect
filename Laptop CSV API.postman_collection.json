@@ -1,0 +1,224 @@
+{
+	"info": {
+		"_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+		"name": "Laptop CSV API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Import Laptops from CSV",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/victo/Desktop/Lab 4 server side/laptop-csv-api/sample-laptops.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/laptops/import",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"import"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Import Laptops from Invalid CSV",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/victo/Desktop/Lab 4 server side/laptop-csv-api/sample-laptops-invalid.csv"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/laptops/import",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"import"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Export All Laptops as CSV",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/export",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"export"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Export Filtered Laptops as CSV",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/export?minPrice=1000&maxPrice=2000",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"export"
+					],
+					"query": [
+						{
+							"key": "minPrice",
+							"value": "1000"
+						},
+						{
+							"key": "maxPrice",
+							"value": "2000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Export Brand and Model Only",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/export-brand-model",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"export-brand-model"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Export Brand and Model with Filter",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/export-brand-model?brand=Dell",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"export-brand-model"
+					],
+					"query": [
+						{
+							"key": "brand",
+							"value": "Dell"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Laptops",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Laptop by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Laptop by ID",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/laptops/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"laptops",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
